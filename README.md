@@ -57,6 +57,9 @@ Each sample consists of:
 * a natural language question
 * a reference answer
 
+Image paths in the dataset files use Windows-style backslashes. On POSIX systems,
+normalize the separators before joining them to the repository root.
+
 This repository is a representative sample rather than a complete image release. The
 static annotations include records for WikiArt, iNaturalist, and FGVC Aircraft, but
 only the FGVC Aircraft image subset is included here.
